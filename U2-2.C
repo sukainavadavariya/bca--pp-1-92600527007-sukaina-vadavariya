@@ -1,0 +1,13 @@
+//arithmetic operation
+#include<stdio.h>
+#include<conio.h>
+
+void main()
+{
+    int x,y;
+    clrscr();
+
+
+
+
+}
